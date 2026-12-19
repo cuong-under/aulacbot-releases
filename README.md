@@ -25,10 +25,10 @@
 </p>
 
 > [!WARNING]
-> AULACBOT is in active development. The first stable release is not published yet. The
-> self-host instructions below use the `edge` pre-release, which tracks `main`; do not use it for
-> production. Desktop installers will appear with the first stable release, and the Android APK in
-> its own rolling release once built.
+> AULACBOT is in active development. There is no stable release yet. The desktop build is an
+> unsigned pre-release: Windows shows a SmartScreen warning, and automatic updates are not signed.
+> Self-host uses the `edge` pre-release, which tracks `main`; do not use it for production. The
+> Android APK is a development build.
 
 ## See it in action
 
@@ -67,8 +67,9 @@ OpenAI Dots, Instinct, OpenClaw, Hermes Agent, and Claude Duet.
 ### Use AULACBOT now
 
 - **Web**: [app.aulac.tech](https://app.aulac.tech)
+- **Desktop (unsigned dev)**: [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1)
+- **Android (dev)**: [aulacbot.apk](https://github.com/cuong-under/aulacbot-releases/releases/tag/android)
 - **CLI**: [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli)
-- **Desktop and Android**: not published yet. The first stable release adds desktop installers; the Android APK gets its own rolling release.
 
 ### Run your own server
 
@@ -104,10 +105,13 @@ The [self-hosting guide](https://aulac.tech/docs/self-host/) covers provider sel
 
 ### Desktop and Android
 
-Desktop installers are built with the first stable release. The Android APK is published in its
-own rolling release at
-[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android) once
-built. Until then, use the web app or the self-hosted edge channel.
+The latest development build is [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1),
+with an unsigned Windows installer and Linux AppImage. Windows shows a SmartScreen warning, and
+automatic updates are not signed. The Android APK is in its own rolling release:
+[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
+
+There is no stable release yet. Use the web app or the self-hosted edge channel if you do not want
+an unsigned build.
 
 ## Use AULACBOT from another agent (MCP)
 
@@ -137,8 +141,9 @@ OpenAI-compatible chat endpoint under `/api/v1`.
 
 ## Release assets
 
-Stable releases are not published yet. The `edge` pre-release currently carries the self-host
-files. When a stable release exists, each stable release publishes:
+Stable releases are not published yet. The `v0.27.1` pre-release carries the unsigned desktop
+installers, and the `edge` pre-release carries the self-host files. When a stable release exists,
+each stable release publishes:
 
 - `install-images.sh`: the one-command self-host installer
 - Desktop installers
