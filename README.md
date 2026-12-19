@@ -79,11 +79,12 @@ root.
 ```bash
 mkdir -p aulacbot && cd aulacbot &&
 curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/download/edge/install-images.sh &&
-AULACBOT_IMAGE_TAG=edge bash install-images.sh
+AULACBOT_IMAGE_TAG=edge AULACBOT_COMPUTER_IMAGE_TAG=edge AULACBOT_UPDATER_IMAGE_TAG=edge bash install-images.sh
 ```
 
 This downloads the `edge` pre-release assets and starts the edge images. The installer creates
-`.env` with random secrets and preserves an existing `.env` when rerun. Edge tracks `main`; use it
+`.env` with random secrets and preserves an existing `.env` when rerun. Set the same three tags to
+`edge` in `.env` so later restarts and the updater use the edge images. Edge tracks `main`; use it
 for development and testing only.
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173), create an account, and connect a model.

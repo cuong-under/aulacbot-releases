@@ -79,11 +79,12 @@ khi chạy bằng quyền root.
 ```bash
 mkdir -p aulacbot && cd aulacbot &&
 curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/download/edge/install-images.sh &&
-AULACBOT_IMAGE_TAG=edge bash install-images.sh
+AULACBOT_IMAGE_TAG=edge AULACBOT_COMPUTER_IMAGE_TAG=edge AULACBOT_UPDATER_IMAGE_TAG=edge bash install-images.sh
 ```
 
 Lệnh này tải asset của pre-release `edge` và chạy image edge. Trình cài đặt tạo `.env` với
-secret ngẫu nhiên và giữ nguyên `.env` nếu đã có. Edge theo dõi nhánh `main`; chỉ dùng để phát
+secret ngẫu nhiên và giữ nguyên `.env` nếu đã có. Đặt cùng ba tag thành `edge` trong `.env` để
+các lần khởi động lại và updater dùng image edge. Edge theo dõi nhánh `main`; chỉ dùng để phát
 triển và thử nghiệm.
 
 Mở [http://127.0.0.1:5173](http://127.0.0.1:5173), tạo tài khoản và kết nối một mô hình.
