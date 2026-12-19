@@ -25,10 +25,10 @@
 </p>
 
 > [!WARNING]
-> AULACBOT đang trong giai đoạn phát triển. Chưa có bản phát hành ổn định đầu tiên. Hướng dẫn
-> tự lưu trữ bên dưới dùng pre-release `edge`, theo dõi nhánh `main`; không dùng cho production.
-> Bộ cài desktop sẽ có ở bản phát hành ổn định đầu tiên; APK Android nằm trong release rolling
-> riêng khi được build.
+> AULACBOT đang trong giai đoạn phát triển. Chưa có bản phát hành ổn định. Bản desktop là
+> pre-release chưa ký: Windows hiện cảnh báo SmartScreen và tự động cập nhật không được ký.
+> Hướng dẫn tự lưu trữ dùng pre-release `edge`, theo dõi nhánh `main`; không dùng cho production.
+> APK Android là bản phát triển.
 
 ## Xem AULACBOT hoạt động
 
@@ -67,8 +67,9 @@ Meta Muse, OpenAI Dots, Instinct, OpenClaw, Hermes Agent và Claude Duet.
 ### Dùng AULACBOT ngay
 
 - **Web**: [app.aulac.tech](https://app.aulac.tech)
+- **Desktop (dev, chưa ký)**: [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1)
+- **Android (dev)**: [aulacbot.apk](https://github.com/cuong-under/aulacbot-releases/releases/tag/android)
 - **CLI**: [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli)
-- **Desktop và Android**: chưa phát hành. Bản ổn định đầu tiên sẽ có bộ cài desktop; APK Android có release rolling riêng.
 
 ### Tự chạy máy chủ
 
@@ -104,9 +105,13 @@ dùng `latest`, tức là chỉ theo bản ổn định. Kênh edge phát hành 
 
 ### Desktop và Android
 
-Bộ cài desktop sẽ có ở bản ổn định đầu tiên. APK Android nằm trong release rolling riêng tại
-[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android) khi
-được build. Trong thời gian chờ, dùng bản web hoặc kênh self-host edge.
+Bản phát triển mới nhất là [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1),
+với bộ cài Windows và AppImage Linux chưa ký. Windows sẽ hiện cảnh báo SmartScreen và tự động
+cập nhật không được ký. APK Android nằm trong release rolling riêng:
+[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
+
+Chưa có bản phát hành ổn định. Dùng bản web hoặc kênh self-host edge nếu bạn không muốn bản
+chưa ký.
 
 ## Dùng AULACBOT từ agent khác (MCP)
 
@@ -136,8 +141,8 @@ OpenAI dưới `/api/v1`.
 
 ## Tài nguyên phát hành
 
-Chưa có bản phát hành ổn định. Pre-release `edge` hiện chứa các tệp self-host. Khi có bản ổn
-định, mỗi bản phát hành ổn định sẽ có:
+Chưa có bản phát hành ổn định. Pre-release `v0.27.1` chứa bộ cài desktop chưa ký, và pre-release
+`edge` chứa các tệp self-host. Khi có bản ổn định, mỗi bản phát hành ổn định sẽ có:
 
 - `install-images.sh`: trình cài đặt tự lưu trữ một lệnh
 - Bộ cài desktop
