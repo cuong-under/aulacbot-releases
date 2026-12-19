@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://app.aulac.tech"><strong>Mở bản web</strong></a>
   ·
-  <a href="https://github.com/cuong-under/aulacbot-releases/releases/latest"><strong>Tải desktop và Android</strong></a>
+  <a href="https://github.com/cuong-under/aulacbot-releases/releases"><strong>Xem bản phát triển</strong></a>
   ·
   <a href="https://aulac.tech/docs/"><strong>Đọc tài liệu</strong></a>
 </p>
@@ -23,6 +23,12 @@
 <p align="center">
   <a href="./README.md">English</a> · Tiếng Việt
 </p>
+
+> [!WARNING]
+> AULACBOT đang trong giai đoạn phát triển. Chưa có bản phát hành ổn định đầu tiên. Hướng dẫn
+> tự lưu trữ bên dưới dùng pre-release `edge`, theo dõi nhánh `main`; không dùng cho production.
+> Bộ cài desktop sẽ có ở bản phát hành ổn định đầu tiên; APK Android nằm trong release rolling
+> riêng khi được build.
 
 ## Xem AULACBOT hoạt động
 
@@ -61,8 +67,8 @@ Meta Muse, OpenAI Dots, Instinct, OpenClaw, Hermes Agent và Claude Duet.
 ### Dùng AULACBOT ngay
 
 - **Web**: [app.aulac.tech](https://app.aulac.tech)
-- **Desktop và Android**: [bản phát hành mới nhất](https://github.com/cuong-under/aulacbot-releases/releases/latest)
 - **CLI**: [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli)
+- **Desktop và Android**: chưa phát hành. Bản ổn định đầu tiên sẽ có bộ cài desktop; APK Android có release rolling riêng.
 
 ### Tự chạy máy chủ
 
@@ -72,20 +78,22 @@ khi chạy bằng quyền root.
 
 ```bash
 mkdir -p aulacbot && cd aulacbot &&
-curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/latest/download/install-images.sh &&
-bash install-images.sh
+curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/download/edge/install-images.sh &&
+AULACBOT_IMAGE_TAG=edge bash install-images.sh
 ```
 
-Trình cài đặt tải các tệp Compose, tạo `.env` với secret ngẫu nhiên và khởi động AULACBOT.
-Nếu `.env` đã có, trình cài đặt giữ nguyên.
+Lệnh này tải asset của pre-release `edge` và chạy image edge. Trình cài đặt tạo `.env` với
+secret ngẫu nhiên và giữ nguyên `.env` nếu đã có. Edge theo dõi nhánh `main`; chỉ dùng để phát
+triển và thử nghiệm.
 
 Mở [http://127.0.0.1:5173](http://127.0.0.1:5173), tạo tài khoản và kết nối một mô hình.
 Computer Docker cục bộ được bật mặc định. Các nhà cung cấp từ xa tùy chọn như `e2b`,
 `novita`, `daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean` và `railway`
 dùng API key tương ứng.
 
-Phải có một bản phát hành ổn định; quá trình cài đặt không tự chuyển sang bản main. Bản cài
-mới dùng tag `latest`, với image cho `linux/amd64` và `linux/arm64`.
+Chưa có bản phát hành ổn định. Khi có, trình cài đặt không đặt `AULACBOT_IMAGE_TAG=edge` sẽ
+dùng `latest`, tức là chỉ theo bản ổn định. Kênh edge phát hành image cho `linux/amd64` và
+`linux/arm64`.
 
 Để chạy trên máy chủ, dùng VPS 2 vCPU và 4 GB RAM, rồi đặt HTTPS trước cổng 5173.
 [Hướng dẫn tự lưu trữ](https://aulac.tech/docs/self-host/) có phần chọn nhà cung cấp,
@@ -95,13 +103,9 @@ mới dùng tag `latest`, với image cho `linux/amd64` và `linux/arm64`.
 
 ### Desktop và Android
 
-Tải bản phát hành mới nhất cho Windows, Linux, macOS hoặc Android. Trên Linux, AppImage cần
-FUSE 2. Bản phân phối chỉ có FUSE 3 có thể chạy bằng:
-
-```bash
-chmod +x AULACBOT-*.AppImage
-./AULACBOT-*.AppImage --appimage-extract-and-run
-```
+Bộ cài desktop sẽ có ở bản ổn định đầu tiên. APK Android nằm trong release rolling riêng tại
+[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android) khi
+được build. Trong thời gian chờ, dùng bản web hoặc kênh self-host edge.
 
 ## Dùng AULACBOT từ agent khác (MCP)
 
@@ -131,12 +135,16 @@ OpenAI dưới `/api/v1`.
 
 ## Tài nguyên phát hành
 
-Mỗi bản phát hành ổn định có:
+Chưa có bản phát hành ổn định. Pre-release `edge` hiện chứa các tệp self-host. Khi có bản ổn
+định, mỗi bản phát hành ổn định sẽ có:
 
 - `install-images.sh`: trình cài đặt tự lưu trữ một lệnh
-- Bộ cài desktop và APK Android
+- Bộ cài desktop
 - `releases.json` (danh sách bản ổn định) và `release.json` (con trỏ edge) cho updater
 - `backup-drill.sh`: kiểm tra bản backup mã hóa trước khi dựa vào nó
+
+APK Android nằm trong release rolling riêng:
+[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
 
 Image máy chủ công khai trên GHCR: `ghcr.io/cuong-under/aulacbot/app`,
 `ghcr.io/cuong-under/aulacbot/computer` và `ghcr.io/cuong-under/aulacbot/updater`.
