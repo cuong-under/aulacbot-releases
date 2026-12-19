@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://app.aulac.tech"><strong>Open the web app</strong></a>
   ·
-  <a href="https://github.com/cuong-under/aulacbot-releases/releases/latest"><strong>Download desktop and Android</strong></a>
+  <a href="https://github.com/cuong-under/aulacbot-releases/releases"><strong>Browse development builds</strong></a>
   ·
   <a href="https://aulac.tech/docs/"><strong>Read the documentation</strong></a>
 </p>
@@ -23,6 +23,12 @@
 <p align="center">
   <a href="./README.vi-VN.md">Tiếng Việt</a> · English
 </p>
+
+> [!WARNING]
+> AULACBOT is in active development. The first stable release is not published yet. The
+> self-host instructions below use the `edge` pre-release, which tracks `main`; do not use it for
+> production. Desktop installers will appear with the first stable release, and the Android APK in
+> its own rolling release once built.
 
 ## See it in action
 
@@ -61,8 +67,8 @@ OpenAI Dots, Instinct, OpenClaw, Hermes Agent, and Claude Duet.
 ### Use AULACBOT now
 
 - **Web**: [app.aulac.tech](https://app.aulac.tech)
-- **Desktop and Android**: [latest release](https://github.com/cuong-under/aulacbot-releases/releases/latest)
 - **CLI**: [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli)
+- **Desktop and Android**: not published yet. The first stable release adds desktop installers; the Android APK gets its own rolling release.
 
 ### Run your own server
 
@@ -72,20 +78,22 @@ root.
 
 ```bash
 mkdir -p aulacbot && cd aulacbot &&
-curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/latest/download/install-images.sh &&
-bash install-images.sh
+curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/download/edge/install-images.sh &&
+AULACBOT_IMAGE_TAG=edge bash install-images.sh
 ```
 
-The installer downloads the Compose files, creates `.env` with random secrets, and starts
-AULACBOT. It preserves an existing `.env` when rerun.
+This downloads the `edge` pre-release assets and starts the edge images. The installer creates
+`.env` with random secrets and preserves an existing `.env` when rerun. Edge tracks `main`; use it
+for development and testing only.
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173), create an account, and connect a model.
 Local Docker computers are on by default. Optional remote providers such as `e2b`, `novita`,
 `daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean`, and `railway` use the matching
 API key.
 
-A stable release must exist; setup does not fall back to main builds. New installs default to
-`latest`, with `linux/amd64` and `linux/arm64` images.
+There is no stable release yet. Once one exists, the same installer without
+`AULACBOT_IMAGE_TAG=edge` will use `latest`, which follows stable releases only. The edge channel
+publishes `linux/amd64` and `linux/arm64` images.
 
 For a server, use a VPS with 2 vCPUs and 4 GB of RAM, then put HTTPS in front of port 5173.
 The [self-hosting guide](https://aulac.tech/docs/self-host/) covers provider selection,
@@ -95,13 +103,10 @@ The [self-hosting guide](https://aulac.tech/docs/self-host/) covers provider sel
 
 ### Desktop and Android
 
-Download the latest release for Windows, Linux, macOS, or Android. On Linux, the AppImage needs
-FUSE 2. Distributions that only include FUSE 3 can run it with:
-
-```bash
-chmod +x AULACBOT-*.AppImage
-./AULACBOT-*.AppImage --appimage-extract-and-run
-```
+Desktop installers are built with the first stable release. The Android APK is published in its
+own rolling release at
+[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android) once
+built. Until then, use the web app or the self-hosted edge channel.
 
 ## Use AULACBOT from another agent (MCP)
 
@@ -131,12 +136,16 @@ OpenAI-compatible chat endpoint under `/api/v1`.
 
 ## Release assets
 
-Each stable release publishes:
+Stable releases are not published yet. The `edge` pre-release currently carries the self-host
+files. When a stable release exists, each stable release publishes:
 
 - `install-images.sh`: the one-command self-host installer
-- Desktop installers and the Android APK
+- Desktop installers
 - `releases.json` (stable release index) and `release.json` (edge pointer) for the updater
 - `backup-drill.sh`: test an encrypted backup before you rely on it
+
+The Android APK lives in a separate rolling release:
+[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
 
 Server images are public on GHCR: `ghcr.io/cuong-under/aulacbot/app`,
 `ghcr.io/cuong-under/aulacbot/computer`, and `ghcr.io/cuong-under/aulacbot/updater`.
