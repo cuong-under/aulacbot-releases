@@ -25,10 +25,10 @@
 </p>
 
 > [!WARNING]
-> AULACBOT is in active development. There is no stable release yet. The desktop build is an
-> unsigned pre-release: Windows shows a SmartScreen warning, and automatic updates are not signed.
-> Self-host uses the `edge` pre-release, which tracks `main`; do not use it for production. The
-> Android APK is a development build.
+> AULACBOT is in active development. Every build is an unsigned development build; there is no
+> stable channel. The desktop build is an unsigned pre-release: Windows shows a SmartScreen
+> warning, and automatic updates are not signed. Self-host uses the `edge` pre-release, which
+> tracks `main`; do not use it for production. The Android APK is a development build.
 
 ## See it in action
 
@@ -93,9 +93,9 @@ Local Docker computers are on by default. Optional remote providers such as `e2b
 `daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean`, and `railway` use the matching
 API key.
 
-There is no stable release yet. Once one exists, the same installer without
-`AULACBOT_IMAGE_TAG=edge` will use `latest`, which follows stable releases only. The edge channel
-publishes `linux/amd64` and `linux/arm64` images.
+Every build is a development build. There is no stable channel and the installer never uses
+`latest`; keep the three tags set to `edge`. The edge channel publishes `linux/amd64` and
+`linux/arm64` images.
 
 For a server, use a VPS with 2 vCPUs and 4 GB of RAM, then put HTTPS in front of port 5173.
 The [self-hosting guide](https://aulac.tech/docs/self-host/) covers provider selection,
@@ -110,8 +110,8 @@ with an unsigned Windows installer and Linux AppImage. Windows shows a SmartScre
 automatic updates are not signed. The Android APK is in its own rolling release:
 [releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
 
-There is no stable release yet. Use the web app or the self-hosted edge channel if you do not want
-an unsigned build.
+Every desktop and Android build is unsigned and in development. Use the web app if you do not
+want an unsigned build.
 
 ## Use AULACBOT from another agent (MCP)
 
@@ -141,13 +141,12 @@ OpenAI-compatible chat endpoint under `/api/v1`.
 
 ## Release assets
 
-Stable releases are not published yet. The `v0.27.1` pre-release carries the unsigned desktop
-installers, and the `edge` pre-release carries the self-host files. When a stable release exists,
-each stable release publishes:
+There is no stable release. The `v0.27.1` pre-release carries the unsigned desktop installers, and
+the `edge` pre-release carries the self-host files:
 
 - `install-images.sh`: the one-command self-host installer
 - Desktop installers
-- `releases.json` (stable release index) and `release.json` (edge pointer) for the updater
+- `release.json` (edge pointer) for the updater
 - `backup-drill.sh`: test an encrypted backup before you rely on it
 
 The Android APK lives in a separate rolling release:

@@ -25,10 +25,10 @@
 </p>
 
 > [!WARNING]
-> AULACBOT đang trong giai đoạn phát triển. Chưa có bản phát hành ổn định. Bản desktop là
-> pre-release chưa ký: Windows hiện cảnh báo SmartScreen và tự động cập nhật không được ký.
-> Hướng dẫn tự lưu trữ dùng pre-release `edge`, theo dõi nhánh `main`; không dùng cho production.
-> APK Android là bản phát triển.
+> AULACBOT đang trong giai đoạn phát triển. Mọi bản đều là bản phát triển chưa ký; không có kênh
+> ổn định. Bản desktop là pre-release chưa ký: Windows hiện cảnh báo SmartScreen và tự động cập
+> nhật không được ký. Hướng dẫn tự lưu trữ dùng pre-release `edge`, theo dõi nhánh `main`; không
+> dùng cho production. APK Android là bản phát triển.
 
 ## Xem AULACBOT hoạt động
 
@@ -93,9 +93,8 @@ Computer Docker cục bộ được bật mặc định. Các nhà cung cấp t�
 `novita`, `daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean` và `railway`
 dùng API key tương ứng.
 
-Chưa có bản phát hành ổn định. Khi có, trình cài đặt không đặt `AULACBOT_IMAGE_TAG=edge` sẽ
-dùng `latest`, tức là chỉ theo bản ổn định. Kênh edge phát hành image cho `linux/amd64` và
-`linux/arm64`.
+Mọi bản đều là bản phát triển. Không có kênh ổn định và trình cài đặt không dùng `latest`; giữ
+cả ba tag là `edge`. Kênh edge phát hành image cho `linux/amd64` và `linux/arm64`.
 
 Để chạy trên máy chủ, dùng VPS 2 vCPU và 4 GB RAM, rồi đặt HTTPS trước cổng 5173.
 [Hướng dẫn tự lưu trữ](https://aulac.tech/docs/self-host/) có phần chọn nhà cung cấp,
@@ -110,7 +109,7 @@ với bộ cài Windows và AppImage Linux chưa ký. Windows sẽ hiện cảnh
 cập nhật không được ký. APK Android nằm trong release rolling riêng:
 [releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
 
-Chưa có bản phát hành ổn định. Dùng bản web hoặc kênh self-host edge nếu bạn không muốn bản
+Mọi bản desktop và Android đều chưa ký và đang phát triển. Dùng bản web nếu bạn không muốn bản
 chưa ký.
 
 ## Dùng AULACBOT từ agent khác (MCP)
@@ -141,12 +140,12 @@ OpenAI dưới `/api/v1`.
 
 ## Tài nguyên phát hành
 
-Chưa có bản phát hành ổn định. Pre-release `v0.27.1` chứa bộ cài desktop chưa ký, và pre-release
-`edge` chứa các tệp self-host. Khi có bản ổn định, mỗi bản phát hành ổn định sẽ có:
+Không có bản phát hành ổn định. Pre-release `v0.27.1` chứa bộ cài desktop chưa ký, và pre-release
+`edge` chứa các tệp self-host:
 
 - `install-images.sh`: trình cài đặt tự lưu trữ một lệnh
 - Bộ cài desktop
-- `releases.json` (danh sách bản ổn định) và `release.json` (con trỏ edge) cho updater
+- `release.json` (con trỏ edge) cho updater
 - `backup-drill.sh`: kiểm tra bản backup mã hóa trước khi dựa vào nó
 
 APK Android nằm trong release rolling riêng:
