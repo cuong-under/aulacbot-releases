@@ -143,7 +143,7 @@ Mã nguồn AULACBOT là riêng tư. Bộ cài đặt, image máy chủ và tài
 theo [Apache License 2.0](./LICENSE) (xem thêm [NOTICE](./NOTICE) và
 [aulac.tech/license](https://aulac.tech/license/)).
 
-Báo lỗi hoặc sự cố cài đặt tới [hello@aulac.tech](mailto:hello@aulac.tech). Báo cáo lỗ hổng bảo
+Báo lỗi hoặc sự cố cài đặt tới [admin@aulac.tech](mailto:admin@aulac.tech). Báo cáo lỗ hổng bảo
 mật riêng tư qua [security@aulac.tech](mailto:security@aulac.tech).
 
 Tìm hiểu thêm tại [aulac.tech](https://aulac.tech).

@@ -146,7 +146,7 @@ AULACBOT's source repository is private. Published installers, server images, an
 are distributed under the [Apache License 2.0](./LICENSE) (see also [NOTICE](./NOTICE) and
 [aulac.tech/license](https://aulac.tech/license/)).
 
-Report bugs or installation issues to [hello@aulac.tech](mailto:hello@aulac.tech). Report security
+Report bugs or installation issues to [admin@aulac.tech](mailto:admin@aulac.tech). Report security
 vulnerabilities privately to [security@aulac.tech](mailto:security@aulac.tech).
 
 Learn more at [aulac.tech](https://aulac.tech).
