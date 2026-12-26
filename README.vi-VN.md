@@ -1,80 +1,81 @@
 <p align="center">
   <a href="https://aulac.tech">
-    <img src="./assets/aulacbot-hero.png" alt="AULACBOT: Giao một công việc cho mỗi bot." width="100%">
+    <img src="./assets/aulacbot-hero.png" alt="AULACBOT — Midnight Observatory & Bầy Lạc Alive: Giao một công việc cho mỗi bot AI." width="100%">
   </a>
 </p>
 
 <h1 align="center">AULACBOT</h1>
 
 <p align="center">
-  <strong>Giao một công việc cho mỗi bot AI.</strong><br>
-  Mỗi bot có bộ nhớ, routine, ứng dụng và computer riêng. Chạy trên máy của bạn,
-  với mô hình do bạn chọn.
+  <strong>Giao một công việc thực thụ cho mỗi trợ lý AI.</strong><br>
+  Mỗi trợ lý có bộ nhớ, tác vụ định kỳ, ứng dụng, công cụ MCP và máy tính riêng.<br>
+  Dùng trên Web, Desktop, Mobile hoặc tự host trên máy chủ của bạn — với bất kỳ mô hình nào.
 </p>
 
 <p align="center">
-  <a href="https://app.aulac.tech"><strong>Mở bản web</strong></a>
+  <a href="https://app.aulac.tech"><strong>Mở Web App</strong></a>
   ·
-  <a href="https://github.com/cuong-under/aulacbot-releases/releases"><strong>Xem bản phát triển</strong></a>
+  <a href="https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.28.0"><strong>Tải Desktop v0.28.0</strong></a>
   ·
-  <a href="https://aulac.tech/docs/"><strong>Đọc tài liệu</strong></a>
+  <a href="https://github.com/cuong-under/aulacbot-releases/releases/download/android/aulacbot.apk"><strong>Tải Android APK</strong></a>
+  ·
+  <a href="https://aulac.tech/docs/"><strong>Tài liệu</strong></a>
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a> · Tiếng Việt
+  <strong>Tiếng Việt</strong> · <a href="./README.md">English</a>
 </p>
 
-> [!WARNING]
-> AULACBOT đang trong giai đoạn phát triển. Mọi bản đều là bản phát triển chưa ký; không có kênh
-> ổn định. Bản desktop là pre-release chưa ký: Windows hiện cảnh báo SmartScreen và tự động cập
-> nhật không được ký. Hướng dẫn tự lưu trữ dùng pre-release `edge`, theo dõi nhánh `main`; không
-> dùng cho production. APK Android là bản phát triển.
+> [!NOTE]
+> AULACBOT đang trong giai đoạn phát triển tích cực. Bản cài Desktop (`v0.28.0`) là pre-release
+> chưa ký số (Windows sẽ hiện cảnh báo SmartScreen và tự động cập nhật chưa ký). File Android APK
+> (`1.0.28`) đã được ký qua EAS và hỗ trợ cập nhật OTA. Self-host sử dụng kênh `edge` theo dõi `main`.
 
-## Xem AULACBOT hoạt động
+## Tải về (Mới nhất: `v0.28.0`)
 
-[![Xem demo AULACBOT](./assets/demo-preview.gif)](./assets/demo.mp4)
+| Nền tảng | Phiên bản | Link tải trực tiếp | Ghi chú |
+| --- | --- | --- | --- |
+| **Web App** | Live | [app.aulac.tech](https://app.aulac.tech) | Midnight Observatory + Bầy Lạc Alive |
+| **Windows Desktop** | `v0.28.0` | [AULACBOT-Setup-0.28.0.exe](https://github.com/cuong-under/aulacbot-releases/releases/download/v0.28.0/AULACBOT-Setup-0.28.0.exe) | Bộ cài chưa ký số (kèm `SHA256SUMS`) |
+| **Linux Desktop** | `v0.28.0` | [AULACBOT-0.28.0.AppImage](https://github.com/cuong-under/aulacbot-releases/releases/download/v0.28.0/AULACBOT-0.28.0.AppImage) | AppImage chưa ký số (kèm `SHA256SUMS`) |
+| **Android APK** | `1.0.28 (12)` | [aulacbot.apk](https://github.com/cuong-under/aulacbot-releases/releases/download/android/aulacbot.apk) | Bản ký EAS ổn định, hỗ trợ cập nhật OTA |
+| **CLI** | npm | [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli) | `npx @aulacbot/cli` |
 
-Mỗi bot có một công việc, bộ nhớ, routine, ứng dụng và computer riêng. Bấm vào ảnh xem trước
-để xem video demo dài 13 giây.
+Xem toàn bộ danh sách phiên bản và mã kiểm tra tại [trang Releases](https://github.com/cuong-under/aulacbot-releases/releases).
 
-![Một bot đang dùng computer của riêng nó](./assets/demo-computer.webp)
+## Midnight Observatory & Bầy Lạc Alive
 
-<details>
-<summary>Ảnh chụp thêm</summary>
+AULACBOT `v0.28.0` mang hệ thống giao diện **Midnight Observatory** đồng nhất trên Web, Desktop,
+Mobile và Tài liệu — kết hợp nền tối obsidian sâu và nền sáng sắc nét cùng **9 bảng màu chất liệu
+Việt Nam** (*Đông Sơn, Sơn mài, Gốm chàm, Đất nung, Vải chàm, Lụa sen, Trăng, Rơm, Mực*).
 
-![Giao diện chat và danh sách bot của AULACBOT](./assets/demo-desktop.webp)
+Mỗi trợ lý đại diện bởi một trong **8 linh vật pixel Bầy Lạc sống động** (*Lạc, Quy, Cóc, Trâu,
+Chép, Nhện, Bướm, Nghê*): thở lệch pha tự nhiên, chớp mắt, liếc theo trỏ chuột trên Web/Desktop,
+có cử động giải phẫu riêng cho từng loài, thể hiện rõ trạng thái (`idle`, `working`, `thinking`,
+`attention`, `muted`) và phản ứng vui nhộn khi bấm hoặc chạm chọc.
 
-</details>
+![AULACBOT Web & Desktop — Midnight Observatory & 8 linh vật Bầy Lạc Alive](./assets/preview-web.png)
 
-## Bạn có thể giao cho bot những gì
+![AULACBOT Mobile — Midnight Observatory & Bầy Lạc Alive trên Android](./assets/preview-mobile.png)
 
-- Routine
-- Bộ nhớ
-- Dùng computer và trình duyệt
-- Computer riêng hoặc dùng chung cho cả nhóm
-- Chat nhóm
-- Giao việc và subagent
-- Dashboard và tài liệu chia sẻ bằng link
-- Chat thoại và gọi điện
-- Bất kỳ mô hình nào, với key của bạn
-- Hàng nghìn tích hợp ứng dụng, cùng MCP
+## Bạn có thể giao cho trợ lý những gì
 
-AULACBOT là lựa chọn tự lưu trữ thay cho Grok Bot. Bạn cũng có thể dùng AULACBOT thay cho
-Meta Muse, OpenAI Dots, Instinct, OpenClaw, Hermes Agent và Claude Duet.
+- **Tác vụ định kỳ & lịch chạy**: chạy tự động với thẻ biên nhận gọn gàng và nút **Hoàn tác (Undo)** trong 5 phút cho chỉnh sửa nội bộ
+- **Bộ nhớ thông minh**: tự gộp ghi chú trùng, tinh chỉnh phiên bản và cảnh báo mâu thuẫn
+- **Máy tính & trình duyệt riêng**: máy tính cá nhân hoặc dùng chung cho cả nhóm qua Docker hoặc sandbox đám mây
+- **Ứng dụng, MCP & Postgres chỉ đọc**: hàng nghìn tích hợp, ghim định nghĩa công cụ MCP (chờ chủ sở hữu duyệt nếu schema thay đổi) và truy vấn PostgreSQL chỉ đọc ngay từ chat hoặc trang
+- **Trang chia sẻ & xem trước tài liệu**: tạo dashboard/tài liệu chia sẻ bằng link và xem trước file Word (`.docx`), Excel (`.xlsx`) ngay trong khung chat
+- **Chat nhóm & subagent**: nhiều trợ lý phối hợp, ủy quyền công việc và cảnh báo trước khi lặp lại hành động ra ngoài
+- **Trò chuyện thoại & gọi điện**: tương tác bằng giọng nói song song với văn bản
+- **Mọi mô hình AI với key của bạn**: OpenAI, Anthropic, Google, DeepSeek, mô hình cục bộ hoặc máy chủ tương thích OpenAI
 
-## Bắt đầu
+AULACBOT là giải pháp tự lưu trữ thay thế cho Grok Bot, Meta Muse, OpenAI Dots, Instinct, OpenClaw,
+Hermes Agent và Claude Duet.
 
-### Dùng AULACBOT ngay
+## Tự chạy máy chủ (Self-host)
 
-- **Web**: [app.aulac.tech](https://app.aulac.tech)
-- **Desktop (dev, chưa ký)**: [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1)
-- **Android (dev)**: [aulacbot.apk](https://github.com/cuong-under/aulacbot-releases/releases/tag/android)
-- **CLI**: [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli)
-
-### Tự chạy máy chủ
-
-AULACBOT chạy bằng Docker. Bạn cần Docker Engine, Compose plugin, curl và OpenSSL.
-Không cần clone mã nguồn hay cài Node. Trên Linux, trình cài đặt sẽ cài Docker giúp bạn
+AULACBOT chạy bằng Docker (PostgreSQL 18). Bạn chỉ cần Docker Engine, Compose plugin, `curl` và
+`openssl` — không cần clone mã nguồn hay cài Node. Trên Linux, trình cài đặt có thể tự cài Docker
 khi chạy bằng quyền root.
 
 ```bash
@@ -83,83 +84,66 @@ curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/download/e
 AULACBOT_IMAGE_TAG=edge AULACBOT_COMPUTER_IMAGE_TAG=edge AULACBOT_UPDATER_IMAGE_TAG=edge bash install-images.sh
 ```
 
-Lệnh này tải asset của pre-release `edge` và chạy image edge. Trình cài đặt tạo `.env` với
-secret ngẫu nhiên và giữ nguyên `.env` nếu đã có. Đặt cùng ba tag thành `edge` trong `.env` để
-các lần khởi động lại và updater dùng image edge. Edge theo dõi nhánh `main`; chỉ dùng để phát
-triển và thử nghiệm.
+Lệnh này tải bộ tệp self-host của kênh `edge` và chạy image công khai trên GHCR (`linux/amd64` và
+`linux/arm64`). Trình cài đặt tự sinh secret ngẫu nhiên trong `.env` ở lần đầu và giữ nguyên `.env`
+khi chạy lại. Giữ cả ba tag ở giá trị `edge` trong `.env` để lần khởi động sau và updater bám đúng
+kênh `edge`.
 
-Mở [http://127.0.0.1:5173](http://127.0.0.1:5173), tạo tài khoản và kết nối một mô hình.
-Computer Docker cục bộ được bật mặc định. Các nhà cung cấp từ xa tùy chọn như `e2b`,
-`novita`, `daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean` và `railway`
-dùng API key tương ứng.
+Mở [http://127.0.0.1:5173](http://127.0.0.1:5173), tạo tài khoản và kết nối mô hình AI. Máy tính
+Docker cục bộ được bật sẵn; các nhà cung cấp sandbox từ xa (`e2b`, `novita`, `daytona`, `createos`,
+`boat`, `boxd`, `instabox`, `digitalocean`, `railway`) sẽ kích hoạt khi bạn cấu hình API key.
 
-Mọi bản đều là bản phát triển. Không có kênh ổn định và trình cài đặt không dùng `latest`; giữ
-cả ba tag là `edge`. Kênh edge phát hành image cho `linux/amd64` và `linux/arm64`.
-
-Để chạy trên máy chủ, dùng VPS 2 vCPU và 4 GB RAM, rồi đặt HTTPS trước cổng 5173.
-[Hướng dẫn tự lưu trữ](https://aulac.tech/docs/self-host/) có phần chọn nhà cung cấp,
+Khi triển khai lên VPS, nên dùng tối thiểu **2 vCPU và 4 GB RAM**, đặt HTTPS trước cổng `5173`.
+Tham khảo [hướng dẫn tự lưu trữ](https://aulac.tech/docs/self-host/),
 [triển khai production](https://aulac.tech/docs/self-host-production/),
-[backup](https://aulac.tech/docs/self-host-backups/) và
+[sao lưu](https://aulac.tech/docs/self-host-backups/) và
 [nâng cấp](https://aulac.tech/docs/self-host-upgrading/).
 
-### Desktop và Android
+> [!IMPORTANT]
+> Nếu bạn nâng cấp từ stack phát triển tạo **trước `v0.28.0`**, đợt đồng bộ nội bộ đã đổi schema
+> riêng Postgres (`aulacbot_private`), tiền tố mã hóa (`aul1:`) và tiền tố API key (`aul_`). Hãy
+> xuất (Export) các tài khoản/bot cần giữ trước khi xóa volume dữ liệu cũ để khởi tạo lại sạch.
 
-Bản phát triển mới nhất là [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1),
-với bộ cài Windows và AppImage Linux chưa ký. Windows sẽ hiện cảnh báo SmartScreen và tự động
-cập nhật không được ký. APK Android nằm trong release rolling riêng:
-[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
+## Dùng AULACBOT từ agent khác (MCP & API)
 
-Mọi bản desktop và Android đều chưa ký và đang phát triển. Dùng bản web nếu bạn không muốn bản
-chưa ký.
+AULACBOT cung cấp MCP server từ xa qua Streamable HTTP:
 
-## Dùng AULACBOT từ agent khác (MCP)
-
-AULACBOT là MCP server từ xa qua Streamable HTTP:
-
-- **Endpoint**: `https://app.aulac.tech/api/mcp`
+- **Endpoint MCP**: `https://app.aulac.tech/api/mcp`
 - **Server card**: `https://aulac.tech/.well-known/mcp/server-card.json`
-- **Registry**: `tech.aulac/aulacbot`
+- **Registry ID**: `tech.aulac/aulacbot`
 - **Hướng dẫn**: [Bot API và MCP](https://aulac.tech/docs/bot-api/#mcp-server)
 
-Đăng nhập bằng OAuth, hoặc gửi API key qua `Authorization: Bearer <key>`. API này cũng có
-[OpenAPI description](https://app.aulac.tech/api/v1/openapi.json) và endpoint chat tương thích
+Xác thực bằng OAuth hoặc header `Authorization: Bearer <key>` (`aul_...`). Cùng API này cũng cung
+cấp [tài liệu OpenAPI](https://app.aulac.tech/api/v1/openapi.json) và endpoint chat tương thích
 OpenAI dưới `/api/v1`.
 
 ## Tài liệu
 
-- [Trang tài liệu](https://aulac.tech/docs/)
+- [Trang chủ tài liệu](https://aulac.tech/docs/)
 - [Tự lưu trữ](https://aulac.tech/docs/self-host/)
 - [Cấu hình](https://aulac.tech/docs/self-host-configuration/)
-- [Mô hình](https://aulac.tech/docs/self-host-models/)
+- [Mô hình AI](https://aulac.tech/docs/self-host-models/)
 - [Công cụ và tích hợp](https://aulac.tech/docs/self-host-integrations/)
-- [Nhà cung cấp computer](https://aulac.tech/docs/self-host-sandbox-providers/)
-- [Backup](https://aulac.tech/docs/self-host-backups/)
+- [Nhà cung cấp máy tính](https://aulac.tech/docs/self-host-sandbox-providers/)
+- [Sao lưu](https://aulac.tech/docs/self-host-backups/)
 - [Nâng cấp](https://aulac.tech/docs/self-host-upgrading/)
-- [Ứng dụng desktop](https://aulac.tech/docs/desktop-app/)
-- [Ứng dụng di động](https://aulac.tech/docs/mobile-app/)
+- [Ứng dụng Desktop](https://aulac.tech/docs/desktop-app/)
+- [Ứng dụng Di động](https://aulac.tech/docs/mobile-app/)
 
-## Tài nguyên phát hành
+## Tài nguyên phát hành & Container Images
 
-Không có bản phát hành ổn định. Pre-release `v0.27.1` chứa bộ cài desktop chưa ký, và pre-release
-`edge` chứa các tệp self-host:
-
-- `install-images.sh`: trình cài đặt tự lưu trữ một lệnh
-- Bộ cài desktop
-- `release.json` (con trỏ edge) cho updater
-- `backup-drill.sh`: kiểm tra bản backup mã hóa trước khi dựa vào nó
-
-APK Android nằm trong release rolling riêng:
-[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
-
-Image máy chủ công khai trên GHCR: `ghcr.io/cuong-under/aulacbot/app`,
-`ghcr.io/cuong-under/aulacbot/computer` và `ghcr.io/cuong-under/aulacbot/updater`.
+- **Desktop pre-release (`v0.28.0`)**: `AULACBOT-Setup-0.28.0.exe`, `AULACBOT-0.28.0.AppImage`, `latest.yml`, `latest-linux.yml`, `SHA256SUMS`
+- **Android rolling release (`android`)**: `aulacbot.apk` (`1.0.28`, build 12)
+- **Bộ tệp self-host (`edge`)**: `install-images.sh`, `docker-compose.images.yml`, `docker-compose.standalone.yml`, `upgrade-postgres.sh`, `backup-drill.sh`, `release.json`, `LICENSE`, `NOTICE`
+- **Image máy chủ công khai trên GHCR**: `ghcr.io/cuong-under/aulacbot/app`, `ghcr.io/cuong-under/aulacbot/computer`, `ghcr.io/cuong-under/aulacbot/updater`
 
 ## Mã nguồn và giấy phép
 
-Mã nguồn AULACBOT là riêng tư. Bộ cài, image máy chủ và tài nguyên phát hành được phân phối
-theo [Apache License 2.0](https://aulac.tech/license/) và có kèm giấy phép cùng tệp notice.
+Mã nguồn AULACBOT là riêng tư. Bộ cài đặt, image máy chủ và tài nguyên phát hành được phân phối
+theo [Apache License 2.0](./LICENSE) (xem thêm [NOTICE](./NOTICE) và
+[aulac.tech/license](https://aulac.tech/license/)).
 
-Báo lỗi và vấn đề cài đặt tới [hello@aulac.tech](mailto:hello@aulac.tech). Báo lỗ hổng bảo mật
-tới [security@aulac.tech](mailto:security@aulac.tech), không đăng công khai trong issue.
+Báo lỗi hoặc sự cố cài đặt tới [hello@aulac.tech](mailto:hello@aulac.tech). Báo cáo lỗ hổng bảo
+mật riêng tư qua [security@aulac.tech](mailto:security@aulac.tech).
 
-Tìm hiểu thêm và so sánh AULACBOT với các công cụ khác tại [aulac.tech](https://aulac.tech).
+Tìm hiểu thêm tại [aulac.tech](https://aulac.tech).

@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://aulac.tech">
-    <img src="./assets/aulacbot-hero.png" alt="AULACBOT: Give each bot a job." width="100%">
+    <img src="./assets/aulacbot-hero.png" alt="AULACBOT — Midnight Observatory & Bầy Lạc Alive: Give each AI bot a job." width="100%">
   </a>
 </p>
 
@@ -8,74 +8,76 @@
 
 <p align="center">
   <strong>Give each AI bot a job.</strong><br>
-  Each bot has its own memory, routines, apps, and computer. Run it on your own machine,
-  with the model you choose.
+  Each bot has its own memory, routines, apps, MCP tools, and dedicated computer.<br>
+  Run it on the web, desktop, mobile, or your own server — with the model you choose.
 </p>
 
 <p align="center">
-  <a href="https://app.aulac.tech"><strong>Open the web app</strong></a>
+  <a href="https://app.aulac.tech"><strong>Open Web App</strong></a>
   ·
-  <a href="https://github.com/cuong-under/aulacbot-releases/releases"><strong>Browse development builds</strong></a>
+  <a href="https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.28.0"><strong>Download Desktop v0.28.0</strong></a>
   ·
-  <a href="https://aulac.tech/docs/"><strong>Read the documentation</strong></a>
+  <a href="https://github.com/cuong-under/aulacbot-releases/releases/download/android/aulacbot.apk"><strong>Download Android APK</strong></a>
+  ·
+  <a href="https://aulac.tech/docs/"><strong>Documentation</strong></a>
 </p>
 
 <p align="center">
-  <a href="./README.vi-VN.md">Tiếng Việt</a> · English
+  <a href="./README.vi-VN.md">Tiếng Việt</a> · <strong>English</strong>
 </p>
 
-> [!WARNING]
-> AULACBOT is in active development. Every build is an unsigned development build; there is no
-> stable channel. The desktop build is an unsigned pre-release: Windows shows a SmartScreen
-> warning, and automatic updates are not signed. Self-host uses the `edge` pre-release, which
-> tracks `main`; do not use it for production. The Android APK is a development build.
+> [!NOTE]
+> AULACBOT is in active development. Desktop builds (`v0.28.0`) are unsigned pre-releases
+> (Windows displays a SmartScreen warning and auto-updates are unsigned). The Android APK
+> (`1.0.28`) is signed via EAS and supports over-the-air updates. Self-hosting uses the `edge`
+> channel tracking `main`.
 
-## See it in action
+## Downloads (Latest: `v0.28.0`)
 
-[![Watch the AULACBOT demo](./assets/demo-preview.gif)](./assets/demo.mp4)
+| Platform | Version | Download | Notes |
+| --- | --- | --- | --- |
+| **Web App** | Live | [app.aulac.tech](https://app.aulac.tech) | Midnight Observatory + Bầy Lạc Alive |
+| **Windows Desktop** | `v0.28.0` | [AULACBOT-Setup-0.28.0.exe](https://github.com/cuong-under/aulacbot-releases/releases/download/v0.28.0/AULACBOT-Setup-0.28.0.exe) | Unsigned installer (`SHA256SUMS` included) |
+| **Linux Desktop** | `v0.28.0` | [AULACBOT-0.28.0.AppImage](https://github.com/cuong-under/aulacbot-releases/releases/download/v0.28.0/AULACBOT-0.28.0.AppImage) | Unsigned AppImage (`SHA256SUMS` included) |
+| **Android APK** | `1.0.28 (12)` | [aulacbot.apk](https://github.com/cuong-under/aulacbot-releases/releases/download/android/aulacbot.apk) | Signed EAS rolling build with OTA updates |
+| **CLI** | npm | [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli) | `npx @aulacbot/cli` |
 
-A bot with a job, its own memory, routines, apps, and a computer it can use. Click the preview
-to watch the 13-second demo.
+Browse all releases and checksums on the [Releases page](https://github.com/cuong-under/aulacbot-releases/releases).
 
-![A bot using its own computer](./assets/demo-computer.webp)
+## Midnight Observatory & Bầy Lạc Alive
 
-<details>
-<summary>More screenshots</summary>
+AULACBOT `v0.28.0` introduces the **Midnight Observatory** design system across Web, Desktop,
+Mobile, and Docs — pairing high-contrast dark obsidian and crisp light boards with **9 Vietnamese
+material palettes** (*Đông Sơn, Sơn mài, Gốm chàm, Đất nung, Vải chàm, Lụa sen, Trăng, Rơm, Mực*).
 
-![AULACBOT chat and bot list](./assets/demo-desktop.webp)
+Every bot is represented by one of the **8 living Bầy Lạc pixel mascots** (*Lạc, Quy, Cóc, Trâu,
+Chép, Nhện, Bướm, Nghê*): each species breathes out of phase, blinks naturally, tracks your pointer
+on web and desktop, performs species-specific animations, reflects live status (`idle`, `working`,
+`thinking`, `attention`, `muted`), and reacts playfully when clicked or tapped.
 
-</details>
+![AULACBOT Web & Desktop — Midnight Observatory Sign-In & 8 Bầy Lạc Alive](./assets/preview-web.png)
+
+![AULACBOT Mobile — Midnight Observatory & Bầy Lạc Alive on Android](./assets/preview-mobile.png)
 
 ## What you can hand to a bot
 
-- Routines
-- Memory
-- Computer and browser use
-- Private or shared team computers
-- Group chats
-- Delegation and subagents
-- Dashboards and docs you can share by link
-- Voice chat and calls
-- Any model, with your own keys
-- Thousands of app integrations, plus MCP
+- **Routines & schedules**: recurring jobs with quiet activity receipts and 5-minute undo on internal edits
+- **Memory with consolidation**: per-bot memory that deduplicates, refines, and flags contradictions
+- **Computer & browser use**: private or shared team computers in Docker or cloud sandboxes
+- **Apps, MCP & read-only Postgres**: thousands of integrations, pinned MCP tool definitions with owner approval on schema changes, and read-only PostgreSQL queries from chat or pages
+- **Shareable pages & previews**: interactive dashboards, docs, and read-only inline Word (`.docx`) and Excel (`.xlsx`) attachment previews
+- **Group chats & subagents**: multi-bot collaboration, delegation, and external-action repeat warnings
+- **Voice chat & calls**: live voice conversations alongside text
+- **Any model, your own keys**: bring OpenAI, Anthropic, Google, DeepSeek, local models, or any OpenAI-compatible provider
 
-AULACBOT is a self-hosted alternative to Grok Bot. It is also an alternative to Meta Muse,
-OpenAI Dots, Instinct, OpenClaw, Hermes Agent, and Claude Duet.
+AULACBOT is a self-hosted alternative to Grok Bot, Meta Muse, OpenAI Dots, Instinct, OpenClaw,
+Hermes Agent, and Claude Duet.
 
-## Get started
+## Run your own server (Self-host)
 
-### Use AULACBOT now
-
-- **Web**: [app.aulac.tech](https://app.aulac.tech)
-- **Desktop (unsigned dev)**: [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1)
-- **Android (dev)**: [aulacbot.apk](https://github.com/cuong-under/aulacbot-releases/releases/tag/android)
-- **CLI**: [@aulacbot/cli](https://www.npmjs.com/package/@aulacbot/cli)
-
-### Run your own server
-
-AULACBOT runs on Docker. You need Docker Engine, the Compose plugin, curl, and OpenSSL. No
-clone or Node install is needed. On Linux, the installer installs Docker for you when run as
-root.
+AULACBOT runs on Docker (PostgreSQL 18). You need Docker Engine, the Compose plugin, `curl`, and
+`openssl` — no source clone or Node install required. On Linux, the installer sets up Docker for
+you when run as root.
 
 ```bash
 mkdir -p aulacbot && cd aulacbot &&
@@ -83,48 +85,40 @@ curl -fsSLO https://github.com/cuong-under/aulacbot-releases/releases/download/e
 AULACBOT_IMAGE_TAG=edge AULACBOT_COMPUTER_IMAGE_TAG=edge AULACBOT_UPDATER_IMAGE_TAG=edge bash install-images.sh
 ```
 
-This downloads the `edge` pre-release assets and starts the edge images. The installer creates
-`.env` with random secrets and preserves an existing `.env` when rerun. Set the same three tags to
-`edge` in `.env` so later restarts and the updater use the edge images. Edge tracks `main`; use it
-for development and testing only.
+This downloads the `edge` self-host assets and starts the published GHCR images (`linux/amd64` and
+`linux/arm64`). The installer generates random secrets in `.env` on first run and preserves an
+existing `.env` on reruns. Keep the three image tags set to `edge` in `.env` so restarts and the
+updater track the `edge` channel.
 
 Open [http://127.0.0.1:5173](http://127.0.0.1:5173), create an account, and connect a model.
-Local Docker computers are on by default. Optional remote providers such as `e2b`, `novita`,
-`daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean`, and `railway` use the matching
-API key.
+Local Docker computers are enabled by default; optional remote sandbox providers (`e2b`, `novita`,
+`daytona`, `createos`, `boat`, `boxd`, `instabox`, `digitalocean`, `railway`) activate when you
+supply their API keys.
 
-Every build is a development build. There is no stable channel and the installer never uses
-`latest`; keep the three tags set to `edge`. The edge channel publishes `linux/amd64` and
-`linux/arm64` images.
-
-For a server, use a VPS with 2 vCPUs and 4 GB of RAM, then put HTTPS in front of port 5173.
-The [self-hosting guide](https://aulac.tech/docs/self-host/) covers provider selection,
+For a VPS deployment, start with at least **2 vCPUs and 4 GB RAM** and terminate HTTPS in front of
+port `5173`. See the [self-hosting guide](https://aulac.tech/docs/self-host/),
 [production deployment](https://aulac.tech/docs/self-host-production/),
 [backups](https://aulac.tech/docs/self-host-backups/), and
 [upgrades](https://aulac.tech/docs/self-host-upgrading/).
 
-### Desktop and Android
+> [!IMPORTANT]
+> If you are upgrading a development stack created **before `v0.28.0`**, the internal rebrand
+> updated the Postgres private schema (`aulacbot_private`), encryption prefixes (`aul1:`), and API
+> key prefixes (`aul_`). Export any accounts or bots you wish to keep before resetting your old
+> development volumes.
 
-The latest development build is [AULACBOT v0.27.1](https://github.com/cuong-under/aulacbot-releases/releases/tag/v0.27.1),
-with an unsigned Windows installer and Linux AppImage. Windows shows a SmartScreen warning, and
-automatic updates are not signed. The Android APK is in its own rolling release:
-[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
+## Use AULACBOT from another agent (MCP & API)
 
-Every desktop and Android build is unsigned and in development. Use the web app if you do not
-want an unsigned build.
+AULACBOT exposes a remote MCP server over Streamable HTTP:
 
-## Use AULACBOT from another agent (MCP)
+- **MCP Endpoint**: `https://app.aulac.tech/api/mcp`
+- **Server Card**: `https://aulac.tech/.well-known/mcp/server-card.json`
+- **Registry ID**: `tech.aulac/aulacbot`
+- **Guide**: [Bot API & MCP](https://aulac.tech/docs/bot-api/#mcp-server)
 
-AULACBOT is a remote MCP server over Streamable HTTP:
-
-- **Endpoint**: `https://app.aulac.tech/api/mcp`
-- **Server card**: `https://aulac.tech/.well-known/mcp/server-card.json`
-- **Registry**: `tech.aulac/aulacbot`
-- **Guide**: [Bot API and MCP](https://aulac.tech/docs/bot-api/#mcp-server)
-
-Sign in with OAuth, or send an API key as `Authorization: Bearer <key>`. The same API also
-serves an [OpenAPI description](https://app.aulac.tech/api/v1/openapi.json) and an
-OpenAI-compatible chat endpoint under `/api/v1`.
+Authenticate via OAuth or `Authorization: Bearer <key>` (`aul_...`). The same API also serves an
+[OpenAPI spec](https://app.aulac.tech/api/v1/openapi.json) and an OpenAI-compatible chat endpoint
+under `/api/v1`.
 
 ## Documentation
 
@@ -139,30 +133,20 @@ OpenAI-compatible chat endpoint under `/api/v1`.
 - [Desktop app](https://aulac.tech/docs/desktop-app/)
 - [Mobile app](https://aulac.tech/docs/mobile-app/)
 
-## Release assets
+## Release assets & container images
 
-There is no stable release. The `v0.27.1` pre-release carries the unsigned desktop installers, and
-the `edge` pre-release carries the self-host files:
-
-- `install-images.sh`: the one-command self-host installer
-- Desktop installers
-- `release.json` (edge pointer) for the updater
-- `backup-drill.sh`: test an encrypted backup before you rely on it
-
-The Android APK lives in a separate rolling release:
-[releases/tag/android](https://github.com/cuong-under/aulacbot-releases/releases/tag/android).
-
-Server images are public on GHCR: `ghcr.io/cuong-under/aulacbot/app`,
-`ghcr.io/cuong-under/aulacbot/computer`, and `ghcr.io/cuong-under/aulacbot/updater`.
+- **Desktop pre-release (`v0.28.0`)**: `AULACBOT-Setup-0.28.0.exe`, `AULACBOT-0.28.0.AppImage`, `latest.yml`, `latest-linux.yml`, `SHA256SUMS`
+- **Android rolling release (`android`)**: `aulacbot.apk` (`1.0.28`, build 12)
+- **Self-host assets (`edge`)**: `install-images.sh`, `docker-compose.images.yml`, `docker-compose.standalone.yml`, `upgrade-postgres.sh`, `backup-drill.sh`, `release.json`, `LICENSE`, `NOTICE`
+- **Public GHCR images**: `ghcr.io/cuong-under/aulacbot/app`, `ghcr.io/cuong-under/aulacbot/computer`, `ghcr.io/cuong-under/aulacbot/updater`
 
 ## Source and license
 
-AULACBOT's source code is private. Published installers, server images, and release assets are
-distributed under the [Apache License 2.0](https://aulac.tech/license/) and include the license
-and notice files.
+AULACBOT's source repository is private. Published installers, server images, and release assets
+are distributed under the [Apache License 2.0](./LICENSE) (see also [NOTICE](./NOTICE) and
+[aulac.tech/license](https://aulac.tech/license/)).
 
-Report bugs and installation problems to [hello@aulac.tech](mailto:hello@aulac.tech). Report
-security vulnerabilities to [security@aulac.tech](mailto:security@aulac.tech), not in a public
-issue.
+Report bugs or installation issues to [hello@aulac.tech](mailto:hello@aulac.tech). Report security
+vulnerabilities privately to [security@aulac.tech](mailto:security@aulac.tech).
 
-Learn more and compare AULACBOT with other tools at [aulac.tech](https://aulac.tech).
+Learn more at [aulac.tech](https://aulac.tech).
