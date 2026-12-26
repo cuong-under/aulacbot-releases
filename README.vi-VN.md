@@ -19,7 +19,7 @@
   ·
   <a href="https://github.com/cuong-under/aulacbot-releases/releases/download/android/aulacbot.apk"><strong>Tải Android APK</strong></a>
   ·
-  <a href="https://aulac.tech/docs/"><strong>Tài liệu</strong></a>
+  <a href="https://aulac.tech/vi/docs/"><strong>Tài liệu</strong></a>
 </p>
 
 <p align="center">
@@ -94,10 +94,10 @@ Docker cục bộ được bật sẵn; các nhà cung cấp sandbox từ xa (`e
 `boat`, `boxd`, `instabox`, `digitalocean`, `railway`) sẽ kích hoạt khi bạn cấu hình API key.
 
 Khi triển khai lên VPS, nên dùng tối thiểu **2 vCPU và 4 GB RAM**, đặt HTTPS trước cổng `5173`.
-Tham khảo [hướng dẫn tự lưu trữ](https://aulac.tech/docs/self-host/),
-[triển khai production](https://aulac.tech/docs/self-host-production/),
-[sao lưu](https://aulac.tech/docs/self-host-backups/) và
-[nâng cấp](https://aulac.tech/docs/self-host-upgrading/).
+Tham khảo [hướng dẫn tự lưu trữ](https://aulac.tech/vi/docs/self-host/),
+[triển khai production](https://aulac.tech/vi/docs/self-host-production/),
+[sao lưu](https://aulac.tech/vi/docs/self-host-backups/) và
+[nâng cấp](https://aulac.tech/vi/docs/self-host-upgrading/).
 
 > [!IMPORTANT]
 > Nếu bạn nâng cấp từ stack phát triển tạo **trước `v0.28.0`**, đợt đồng bộ nội bộ đã đổi schema
@@ -111,7 +111,7 @@ AULACBOT cung cấp MCP server từ xa qua Streamable HTTP:
 - **Endpoint MCP**: `https://app.aulac.tech/api/mcp`
 - **Server card**: `https://aulac.tech/.well-known/mcp/server-card.json`
 - **Registry ID**: `tech.aulac/aulacbot`
-- **Hướng dẫn**: [Bot API và MCP](https://aulac.tech/docs/bot-api/#mcp-server)
+- **Hướng dẫn**: [Bot API và MCP](https://aulac.tech/vi/docs/bot-api/#mcp-server)
 
 Xác thực bằng OAuth hoặc header `Authorization: Bearer <key>` (`aul_...`). Cùng API này cũng cung
 cấp [tài liệu OpenAPI](https://app.aulac.tech/api/v1/openapi.json) và endpoint chat tương thích
@@ -119,16 +119,16 @@ OpenAI dưới `/api/v1`.
 
 ## Tài liệu
 
-- [Trang chủ tài liệu](https://aulac.tech/docs/)
-- [Tự lưu trữ](https://aulac.tech/docs/self-host/)
-- [Cấu hình](https://aulac.tech/docs/self-host-configuration/)
-- [Mô hình AI](https://aulac.tech/docs/self-host-models/)
-- [Công cụ và tích hợp](https://aulac.tech/docs/self-host-integrations/)
-- [Nhà cung cấp máy tính](https://aulac.tech/docs/self-host-sandbox-providers/)
-- [Sao lưu](https://aulac.tech/docs/self-host-backups/)
-- [Nâng cấp](https://aulac.tech/docs/self-host-upgrading/)
-- [Ứng dụng Desktop](https://aulac.tech/docs/desktop-app/)
-- [Ứng dụng Di động](https://aulac.tech/docs/mobile-app/)
+- [Trang chủ tài liệu](https://aulac.tech/vi/docs/)
+- [Tự lưu trữ](https://aulac.tech/vi/docs/self-host/)
+- [Cấu hình](https://aulac.tech/vi/docs/self-host-configuration/)
+- [Mô hình AI](https://aulac.tech/vi/docs/self-host-models/)
+- [Công cụ và tích hợp](https://aulac.tech/vi/docs/self-host-integrations/)
+- [Nhà cung cấp máy tính](https://aulac.tech/vi/docs/self-host-sandbox-providers/)
+- [Sao lưu](https://aulac.tech/vi/docs/self-host-backups/)
+- [Nâng cấp](https://aulac.tech/vi/docs/self-host-upgrading/)
+- [Ứng dụng Desktop](https://aulac.tech/vi/docs/desktop-app/)
+- [Ứng dụng Di động](https://aulac.tech/vi/docs/mobile-app/)
 
 ## Tài nguyên phát hành & Container Images
 
